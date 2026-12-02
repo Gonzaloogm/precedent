@@ -3,3 +3,7 @@ node_modules/
 .env.*
 .DS_Store
 *.log
+
+# Private planning and local context (not published)
+ROADMAP.md
+CLAUDE.local.md
